@@ -1,0 +1,6 @@
+id=mMediatekIMS-VoLTE-GSI
+name=MediatekIMS-VoLTE-GSI
+versionCode=1.1.0
+author=karlhaines82
+description=MediatekIMS service and VoLTE properties. Enables broken calling and VoLTE on many GSI roms for newer MTK devices.
+
