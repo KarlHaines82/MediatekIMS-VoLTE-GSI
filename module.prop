@@ -1,6 +1,6 @@
 id=mtk-volte-fix
 name=MediatekIMS-VoLTE-GSI
-versionCode=0.2
+version=0.3
 author=karlhaines82
 description=MediatekIMS service and VoLTE properties. Enables broken calling and VoLTE on many GSI roms for newer MTK devices.
 
